@@ -23,6 +23,8 @@
 | `mirserverbot-0.1-client.zip` | 客户端程序（登录器 + 游戏主程序，几 MB） |
 | 素材包（网盘） | 客户端的地图、图片、声音，约 6 GB。链接：**https://pan.quark.cn/s/e85b3e1e7218** |
 
+群 180813103 可以下载群文件的客户端看演示服。欢迎测试和提出意见以帮助更新。
+
 ## 快速开始
 
 1. 把 `mirserverbot-0.1-server.zip` 解压到**纯英文、没有空格**的路径，例如 `D:\mirserverbot`。
